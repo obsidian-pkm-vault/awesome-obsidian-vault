@@ -137,14 +137,6 @@
   },
   {
     "category": "Knowledge & Reference",
-    "name": "Knowledge",
-    "author": "Nikitavoloboev",
-    "vault": "https://github.com/nikitavoloboev/knowledge",
-    "web": "https://nikiv.dev/",
-    "star": false
-  },
-  {
-    "category": "Knowledge & Reference",
     "name": "Obsidian Hub",
     "author": null,
     "vault": "https://github.com/obsidian-community/obsidian-hub",
@@ -377,6 +369,14 @@
   },
   {
     "category": "Sample Vaults & Templates",
+    "name": "Cogiforge",
+    "author": "Arthuro0103",
+    "vault": "https://github.com/Arthuro0103/cogiforge",
+    "web": null,
+    "star": false
+  },
+  {
+    "category": "Sample Vaults & Templates",
     "name": "DashboardPlusPlus",
     "author": "TfTHacker",
     "vault": "https://github.com/TfTHacker/DashboardPlusPlus",
@@ -476,6 +476,14 @@
     "name": "Undercroft",
     "author": "Latticework Labs",
     "vault": "https://github.com/latticeworklabs-eng/undercroft",
+    "web": null,
+    "star": false
+  },
+  {
+    "category": "Sample Vaults & Templates",
+    "name": "Vault of Loci",
+    "author": "erikunha",
+    "vault": "https://github.com/erikunha/vault-of-loci",
     "web": null,
     "star": false
   }
