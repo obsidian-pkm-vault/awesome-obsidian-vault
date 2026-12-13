@@ -44,10 +44,80 @@ jobs:
             "./**/*.md"
           fail: false
 
-      - name: Open issue on broken links
-        if: steps.lychee.outputs.exit_code != 0 && github.event_name != 'pull_request'
-        uses: peter-evans/create-issue-from-file@v5
+      - name: Sync the broken-links issue
+        if: github.event_name != 'pull_request'
+        uses: actions/github-script@v7
+        env:
+          LYCHEE_EXIT_CODE: ${{ steps.lychee.outputs.exit_code }}
         with:
-          title: "🔗 Broken links detected"
-          content-filepath: ./lychee/out.md
-          labels: broken-links, automated
+          script: |
+            // Keep a single rolling issue instead of one per failing run: update
+            // it while links are broken and close it once they resolve again.
+            const fs = require("node:fs");
+            const failed = Number(process.env.LYCHEE_EXIT_CODE) !== 0;
+            const { owner, repo } = context.repo;
+
+            const open = await github.paginate(github.rest.issues.listForRepo, {
+              owner,
+              repo,
+              state: "open",
+              labels: "broken-links",
+              per_page: 100,
+            });
+            const tracked = open.filter((issue) => !issue.pull_request);
+
+            if (failed) {
+              const body = fs.existsSync("lychee/out.md")
+                ? fs.readFileSync("lychee/out.md", "utf8")
+                : "lychee did not write a report. Check the workflow log.";
+              const keep = tracked[0];
+
+              if (keep) {
+                await github.rest.issues.update({
+                  owner,
+                  repo,
+                  issue_number: keep.number,
+                  body,
+                });
+              } else {
+                await github.rest.issues.create({
+                  owner,
+                  repo,
+                  title: "🔗 Broken links detected",
+                  body,
+                  labels: ["broken-links", "automated"],
+                });
+              }
+
+              for (const duplicate of tracked.slice(1)) {
+                await github.rest.issues.createComment({
+                  owner,
+                  repo,
+                  issue_number: duplicate.number,
+                  body: `Duplicate of #${keep.number}; tracking continues there.`,
+                });
+                await github.rest.issues.update({
+                  owner,
+                  repo,
+                  issue_number: duplicate.number,
+                  state: "closed",
+                  state_reason: "not_planned",
+                });
+              }
+            } else {
+              for (const issue of tracked) {
+                await github.rest.issues.createComment({
+                  owner,
+                  repo,
+                  issue_number: issue.number,
+                  body: "All links in the repository resolve again. Closing; a later failing run opens a new issue.",
+                });
+                await github.rest.issues.update({
+                  owner,
+                  repo,
+                  issue_number: issue.number,
+                  state: "closed",
+                  state_reason: "completed",
+                });
+              }
+            }
