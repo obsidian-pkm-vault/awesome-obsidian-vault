@@ -61,7 +61,7 @@ A curated list of awesome resources, templates, guides for developers, digital g
     <tr><td>Cheatsheets — Rico Sta. Cruz</td><td><a href="https://github.com/rstacruz/cheatsheets">vault</a> / <a href="https://devhints.io/">web</a></td><td></td></tr>
     <tr><td>Gatekeeperwiki Game — Gravity Lagoon</td><td><a href="https://github.com/Mondrethos/gatekeeperwiki">vault</a> / <a href="https://www.gatekeeper.wiki/">web</a></td><td></td></tr>
     <tr><td>KaaS — Jimbrig</td><td><a href="https://github.com/jimbrig/KaaS">vault</a> / <a href="https://kaas.jimbrig.com/">web</a></td><td></td></tr>
-    <tr><td>Obsidian Hub</td><td><a href="https://github.com/obsidian-community/obsidian-hub">vault</a> / <a href="https://publish.obsidian.md/hub/00+-+Start+here">web</a></td><td>✨</td></tr>
+    <tr><td>Obsidian Hub</td><td><a href="https://github.com/community-archive/obsidian-hub">vault</a> / <a href="https://publish.obsidian.md/hub/00+-+Start+here">web</a></td><td>✨</td></tr>
     <tr><td>Obsidian Icewind — Shervinsahba</td><td><a href="https://github.com/shervinsahba/obsidian-icewind">vault</a> / <a href="https://icewind.quest/">web</a></td><td>✨</td></tr>
     <tr><td>Ontology Engineering Curriculum — fabio-rovai</td><td><a href="https://github.com/fabio-rovai/ontology-curriculum/tree/main/vault">vault</a></td><td></td></tr>
     <tr><td>Podcast Wiki — HagaiHen</td><td><a href="https://github.com/HagaiHen/podcast-wiki">vault</a> / <a href="https://hagaihen.github.io/podcast-wiki/">web</a></td><td></td></tr>
@@ -76,7 +76,7 @@ A curated list of awesome resources, templates, guides for developers, digital g
       <td></td>
     </tr>
     <tr><td>Computer Guides — mayfrost</td><td><a href="https://github.com/mayfrost/guides/tree/master">vault</a></td><td></td></tr>
-    <tr><td>Computing notes — Noodleslove</td><td><a href="https://github.com/noodleslove/notes">vault</a></td><td></td></tr>
+    <tr><td>Computing notes — Pakgin</td><td><a href="https://github.com/pakgin/notes">vault</a></td><td></td></tr>
     <tr><td>CS Notes — xy-241</td><td><a href="https://github.com/xy-241/CS-Notes">vault</a> / <a href="https://notes.yxy.ninja/">web</a></td><td></td></tr>
     <tr><td>CyberChef — GCHQ</td><td><a href="https://github.com/gchq/CyberChef">vault</a> / <a href="https://gchq.github.io/CyberChef/">web</a></td><td></td></tr>
     <tr><td>Data Engineering Wiki</td><td><a href="https://github.com/data-engineering-community/data-engineering-wiki">vault</a> / <a href="https://dataengineering.wiki/Index">web</a></td><td></td></tr>
@@ -100,8 +100,8 @@ A curated list of awesome resources, templates, guides for developers, digital g
     <tr><td>Devine Lu Linvega (oscean)</td><td><a href="https://github.com/XXIIVV/oscean">vault</a> / <a href="https://wiki.xxiivv.com/site/home.html">web</a></td><td></td></tr>
     <tr><td>Digital Gardeners — MaggieAppleton</td><td><a href="https://github.com/MaggieAppleton/digital-gardeners">vault</a></td><td></td></tr>
     <tr><td>Hundred Rabbits site</td><td><a href="https://github.com/hundredrabbits/100r.co">vault</a> / <a href="https://100r.co/site/home.html">web</a></td><td></td></tr>
-    <tr><td>Obsidian Digital Garden — ThatOtherAndrew</td><td><a href="https://github.com/ThatOtherAndrew/obsidian-digital-garden">vault</a> / <a href="https://notes.thatother.dev/">web</a></td><td></td></tr>
-    <tr><td>Obsidian Garden — sina-salahshour</td><td><a href="https://github.com/sina-salahshour/obsidian-garden">vault</a> / <a href="https://garden.drhexe.ir">web</a></td><td></td></tr>
+    <tr><td>Obsidian Digital Garden — m31-galaxy</td><td><a href="https://github.com/m31-galaxy/obsidian-digital-garden">vault</a> / <a href="https://notes.thatother.dev/">web</a></td><td></td></tr>
+    <tr><td>Obsidian Garden — sina-salahshour</td><td><a href="https://github.com/sina-salahshour/obsidian-garden">vault</a> / <a href="https://www.datagarden.ir/">web</a></td><td></td></tr>
     <tr><td>Rekka Bellum (kokorobot)</td><td><a href="https://github.com/rekkabell/kokorobot">vault</a> / <a href="https://kokorobot.ca/site/">web</a></td><td></td></tr>
     <tr><td>Topobon — Uroybd</td><td><a href="https://github.com/uroybd/topobon">vault</a> / <a href="https://hermitage.utsob.me/">web</a></td><td>✨</td></tr>
   </tbody>
@@ -113,7 +113,7 @@ A curated list of awesome resources, templates, guides for developers, digital g
       <td></td>
     </tr>
     <tr><td>DashboardPlusPlus — TfTHacker</td><td><a href="https://github.com/TfTHacker/DashboardPlusPlus">vault</a> / <a href="https://tfthacker.com/DashboardPlusPLus">web</a></td><td></td></tr>
-    <tr><td>Digital Garden Docs — oleeskild</td><td><a href="https://github.com/oleeskild/digitalgardendocs">vault</a> / <a href="https://dg-docs.ole.dev/">web</a></td><td></td></tr>
+    <tr><td>Digital Garden Docs — oleeskild</td><td><a href="https://github.com/oleeskild/digitalgardendocs">vault</a> / <a href="https://docs.forestry.md/">web</a></td><td></td></tr>
     <tr><td>FridayOS 1.0 — Robinson AI Lab / Owen Teng</td><td><a href="https://github.com/Robinson-AI-Lab/FridayOS1.0">vault</a></td><td></td></tr>
     <tr><td>Ideaverse — LYT (Nick Milo)</td><td><a href="https://www.linkingyourthinking.com/ideaverse-for-obsidian/onboarding-ideaverse">web</a></td><td></td></tr>
     <tr><td>Kepano Obsidian</td><td><a href="https://github.com/kepano/kepano-obsidian">vault</a> / <a href="https://stephango.com/vault">web</a></td><td>✨</td></tr>
@@ -123,7 +123,7 @@ A curated list of awesome resources, templates, guides for developers, digital g
     <tr><td>Obsidian Vault Template — CyanVoxel</td><td><a href="https://github.com/CyanVoxel/Obsidian-Vault-Template">vault</a></td><td></td></tr>
     <tr><td>Personal Knowledge Base Template — wangshuhui0613</td><td><a href="https://github.com/wangshuhui0613/keep-the-why">vault</a> / <a href="https://wangshuhui0613.github.io/keep-the-why/">web</a></td><td></td></tr>
     <tr><td>Second Brain Starter — secondbrainstarter</td><td><a href="https://github.com/secondbrainstarter/second-brain-starter">vault</a> / <a href="https://secondbrainstarter.github.io/">web</a></td><td></td></tr>
-    <tr><td>Self-Knowledge Vault — Tanudai</td><td><a href="https://github.com/tanudai/obsidian-self-knowledge-vault">vault</a> / <a href="https://astrodai.in/obsidian/">web</a></td><td></td></tr>
+    <tr><td>Self-Knowledge Vault — Tanudai</td><td><a href="https://github.com/tanudai/ASTRODAI-VAULT">vault</a> / <a href="https://astrodai.com/obsidian/">web</a></td><td></td></tr>
     <tr><td>Undercroft — Latticework Labs</td><td><a href="https://github.com/latticeworklabs-eng/undercroft">vault</a></td><td></td></tr>
     <tr><td>Vault of Loci — erikunha</td><td><a href="https://github.com/erikunha/vault-of-loci">vault</a></td><td></td></tr>
   </tbody>
@@ -162,7 +162,7 @@ A curated list of awesome resources, templates, guides for developers, digital g
     <tr class="section-row">
       <th rowspan="5" class="category-cell">Encyclopedia Resources</th>
       <td>Kiwix Library</td>
-      <td><a href="https://library.kiwix.org/#lang=eng">library</a></td>
+      <td><a href="https://browse.library.kiwix.org/">library</a></td>
     </tr>
     <tr><td>Project N.O.M.A.D.</td><td><a href="https://github.com/crosstalk-solutions/project-nomad">vault</a> / <a href="https://www.projectnomad.us/">web</a></td></tr>
     <tr><td>Wikimedia Dumps</td><td><a href="https://dumps.wikimedia.org/other/static_html_dumps/">static HTML Dumps</a></td></tr>

@@ -139,7 +139,7 @@
     "category": "Knowledge & Reference",
     "name": "Obsidian Hub",
     "author": null,
-    "vault": "https://github.com/obsidian-community/obsidian-hub",
+    "vault": "https://github.com/community-archive/obsidian-hub",
     "web": "https://publish.obsidian.md/hub/00+-+Start+here",
     "star": true
   },
@@ -202,8 +202,8 @@
   {
     "category": "Programming & Software",
     "name": "Computing notes",
-    "author": "Noodleslove",
-    "vault": "https://github.com/noodleslove/notes",
+    "author": "Pakgin",
+    "vault": "https://github.com/pakgin/notes",
     "web": null,
     "star": false
   },
@@ -338,8 +338,8 @@
   {
     "category": "Publishing & Personal Sites",
     "name": "Obsidian Digital Garden",
-    "author": "ThatOtherAndrew",
-    "vault": "https://github.com/ThatOtherAndrew/obsidian-digital-garden",
+    "author": "m31-galaxy",
+    "vault": "https://github.com/m31-galaxy/obsidian-digital-garden",
     "web": "https://notes.thatother.dev/",
     "star": false
   },
@@ -348,7 +348,7 @@
     "name": "Obsidian Garden",
     "author": "sina-salahshour",
     "vault": "https://github.com/sina-salahshour/obsidian-garden",
-    "web": "https://garden.drhexe.ir",
+    "web": "https://www.datagarden.ir/",
     "star": false
   },
   {
@@ -388,7 +388,7 @@
     "name": "Digital Garden Docs",
     "author": "oleeskild",
     "vault": "https://github.com/oleeskild/digitalgardendocs",
-    "web": "https://dg-docs.ole.dev/",
+    "web": "https://docs.forestry.md/",
     "star": false
   },
   {
@@ -467,8 +467,8 @@
     "category": "Sample Vaults & Templates",
     "name": "Self-Knowledge Vault",
     "author": "Tanudai",
-    "vault": "https://github.com/tanudai/obsidian-self-knowledge-vault",
-    "web": "https://astrodai.in/obsidian/",
+    "vault": "https://github.com/tanudai/ASTRODAI-VAULT",
+    "web": "https://astrodai.com/obsidian/",
     "star": false
   },
   {
