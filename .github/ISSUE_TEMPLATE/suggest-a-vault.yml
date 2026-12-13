@@ -51,3 +51,5 @@ body:
           required: true
         - label: It isn't already in the list.
           required: true
+        - label: I am the author, or I am submitting with the author's knowledge, and I have disclosed any commercial affiliation.
+          required: true

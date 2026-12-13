@@ -90,6 +90,10 @@ content section of `README.md` (after `Resources`).
 
 - Markdown-based vaults / knowledge bases, ideally Obsidian-compatible.
 - Content that is publicly accessible (a repository or a live site).
+- A downloadable vault should have a public source (a repository or a direct
+  download) and a stated license, so readers can copy and adapt it.
+- The entry must stand on its own: no sign-up gate, and no funnel towards a
+  paid product or service.
 
 Output from static-site generators (Hugo, Quartz, etc.) is welcome — note that
 the syntax may not be 100% Obsidian-compatible, as mentioned in the README.
