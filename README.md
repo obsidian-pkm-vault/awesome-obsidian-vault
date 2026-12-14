@@ -9,7 +9,7 @@
 
 A curated list of awesome resources, templates, guides for developers, digital gardeners, and learners as an obsidian vault (basically markdown format with assets) that can be downloaded and used offline.
 
-## Vaults and websites grouped by topic or purpose (61)
+## Vaults and websites grouped by topic or purpose (62)
 
 > [!TIP]
 > ✨ marks a standout pick — a particularly polished, complete, or popular vault.
@@ -107,7 +107,7 @@ A curated list of awesome resources, templates, guides for developers, digital g
   </tbody>
   <tbody>
     <tr class="section-row">
-      <th rowspan="15" class="category-cell">Sample Vaults &amp; Templates</th>
+      <th rowspan="16" class="category-cell">Sample Vaults &amp; Templates</th>
       <td>Cogiforge — Arthuro0103</td>
       <td><a href="https://github.com/Arthuro0103/cogiforge">vault</a></td>
       <td></td>
@@ -117,6 +117,7 @@ A curated list of awesome resources, templates, guides for developers, digital g
     <tr><td>FridayOS 1.0 — Robinson AI Lab / Owen Teng</td><td><a href="https://github.com/Robinson-AI-Lab/FridayOS1.0">vault</a></td><td></td></tr>
     <tr><td>Ideaverse — LYT (Nick Milo)</td><td><a href="https://www.linkingyourthinking.com/ideaverse-for-obsidian/onboarding-ideaverse">web</a></td><td></td></tr>
     <tr><td>Kepano Obsidian</td><td><a href="https://github.com/kepano/kepano-obsidian">vault</a> / <a href="https://stephango.com/vault">web</a></td><td>✨</td></tr>
+    <tr><td>Obsidian Business OS — incredible-one</td><td><a href="https://github.com/incredible-one/obsidian-business-os">vault</a></td><td></td></tr>
     <tr><td>Obsidian Consulting Components — Engagement Desk</td><td><a href="https://github.com/engagementdesk/obsidian-consulting-components">vault</a></td><td></td></tr>
     <tr><td>Obsidian Templates — Groepl</td><td><a href="https://github.com/groepl/Obsidian-Templates">vault</a></td><td></td></tr>
     <tr><td>Obsidian Templates — Ykerus</td><td><a href="https://github.com/ykerus/obsidian-templates">vault</a></td><td></td></tr>

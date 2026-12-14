@@ -417,6 +417,14 @@
   },
   {
     "category": "Sample Vaults & Templates",
+    "name": "Obsidian Business OS",
+    "author": "incredible-one",
+    "vault": "https://github.com/incredible-one/obsidian-business-os",
+    "web": null,
+    "star": false
+  },
+  {
+    "category": "Sample Vaults & Templates",
     "name": "Obsidian Consulting Components",
     "author": "Engagement Desk",
     "vault": "https://github.com/engagementdesk/obsidian-consulting-components",
