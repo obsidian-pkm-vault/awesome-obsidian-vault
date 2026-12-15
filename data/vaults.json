@@ -201,6 +201,14 @@
   },
   {
     "category": "Programming & Software",
+    "name": "CompuWiki",
+    "author": "David7ce",
+    "vault": "https://github.com/compuwiki/compuwiki.github.io",
+    "web": "https://compuwiki.github.io/",
+    "star": false
+  },
+  {
+    "category": "Programming & Software",
     "name": "Computing notes",
     "author": "Pakgin",
     "vault": "https://github.com/pakgin/notes",

@@ -9,7 +9,7 @@
 
 A curated list of awesome resources, templates, guides for developers, digital gardeners, and learners as an obsidian vault (basically markdown format with assets) that can be downloaded and used offline.
 
-## Vaults and websites grouped by topic or purpose (61)
+## Vaults and websites grouped by topic or purpose (62)
 
 > [!TIP]
 > ✨ marks a standout pick — a particularly polished, complete, or popular vault.
@@ -70,13 +70,14 @@ A curated list of awesome resources, templates, guides for developers, digital g
   </tbody>
   <tbody>
     <tr class="section-row">
-      <th rowspan="15" class="category-cell">Programming &amp; Software</th>
+      <th rowspan="16" class="category-cell">Programming &amp; Software</th>
       <td>Awesome Agent Skills — VoltAgent</td>
       <td><a href="https://github.com/VoltAgent/awesome-agent-skills">vault</a> / <a href="https://officialskills.sh/">web</a></td>
       <td></td>
     </tr>
     <tr><td>Computer Guides — mayfrost</td><td><a href="https://github.com/mayfrost/guides/tree/master">vault</a></td><td></td></tr>
     <tr><td>Computing notes — Pakgin</td><td><a href="https://github.com/pakgin/notes">vault</a></td><td></td></tr>
+    <tr><td>CompuWiki — David7ce</td><td><a href="https://github.com/compuwiki/compuwiki.github.io">vault</a> / <a href="https://compuwiki.github.io/">web</a></td><td></td></tr>
     <tr><td>CS Notes — xy-241</td><td><a href="https://github.com/xy-241/CS-Notes">vault</a> / <a href="https://notes.yxy.ninja/">web</a></td><td></td></tr>
     <tr><td>CyberChef — GCHQ</td><td><a href="https://github.com/gchq/CyberChef">vault</a> / <a href="https://gchq.github.io/CyberChef/">web</a></td><td></td></tr>
     <tr><td>Data Engineering Wiki</td><td><a href="https://github.com/data-engineering-community/data-engineering-wiki">vault</a> / <a href="https://dataengineering.wiki/Index">web</a></td><td></td></tr>
