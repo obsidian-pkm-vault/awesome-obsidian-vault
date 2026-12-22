@@ -494,5 +494,13 @@
     "vault": "https://github.com/erikunha/vault-of-loci",
     "web": null,
     "star": false
+  },
+  {
+    "category": "Sample Vaults & Templates",
+    "name": "Exportr AI Chat Starter Vault",
+    "author": "averixforge",
+    "vault": "https://github.com/averixforge/exportr-obsidian-vault",
+    "web": null,
+    "star": false
   }
 ]
