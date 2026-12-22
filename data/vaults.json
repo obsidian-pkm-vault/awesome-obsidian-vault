@@ -494,5 +494,13 @@
     "vault": "https://github.com/erikunha/vault-of-loci",
     "web": null,
     "star": false
+  },
+  {
+    "category": "Sample Vaults & Templates",
+    "name": "JDAK (Johnny Decimal Agent Kit)",
+    "author": "kenmazaika",
+    "vault": "https://github.com/kenmazaika/jdak-template",
+    "web": null,
+    "star": false
   }
 ]
