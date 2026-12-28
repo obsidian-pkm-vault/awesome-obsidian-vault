@@ -107,7 +107,7 @@ A curated list of awesome resources, templates, guides for developers, digital g
     <tr><td>DashboardPlusPlus</td><td>TfTHacker</td><td><a href="https://github.com/TfTHacker/DashboardPlusPlus">vault</a> / <a href="https://tfthacker.com/DashboardPlusPLus">web</a></td><td></td></tr>
     <tr><td>Digital Garden Docs</td><td>oleeskild</td><td><a href="https://github.com/oleeskild/digitalgardendocs">vault</a> / <a href="https://docs.forestry.md/">web</a></td><td></td></tr>
     <tr><td>FridayOS 1.0</td><td><span title="Robinson AI Lab / Owen Teng">Robinson AI Lab / O…</span></td><td><a href="https://github.com/Robinson-AI-Lab/FridayOS1.0">vault</a></td><td></td></tr>
-    <tr><td>Ideaverse</td><td>LYT (Nick Milo)</td><td><a href="https://www.linkingyourthinking.com/ideaverse-for-obsidian/onboarding-ideaverse">web</a></td><td></td></tr>
+    <tr><td>Ideaverse</td><td>LYT (Nick Milo)</td><td><a href="https://download.filekitcdn.com/d/dv87Nny89souiCFyZqnEgh/9EJuyb5TssXSGr1W9R752g">vault</a> / <a href="https://www.linkingyourthinking.com/ideaverse-for-obsidian/onboarding-ideaverse">web</a></td><td></td></tr>
     <tr><td><span title="JDAK (Johnny Decimal Agent Kit)">JDAK (Johnny Decimal Agent…</span></td><td>kenmazaika</td><td><a href="https://github.com/kenmazaika/jdak-template">vault</a></td><td></td></tr>
     <tr><td>Kepano Obsidian</td><td>Steph Ango</td><td><a href="https://github.com/kepano/kepano-obsidian">vault</a> / <a href="https://stephango.com/vault">web</a></td><td>✨</td></tr>
     <tr><td><span title="Obsidian Consulting Components">Obsidian Consulting Compone…</span></td><td>Engagement Desk</td><td><a href="https://github.com/engagementdesk/obsidian-consulting-components">vault</a></td><td></td></tr>
