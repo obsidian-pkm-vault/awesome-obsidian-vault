@@ -46,11 +46,8 @@ function cell(text, max) {
   return `<span title="${escAttr(full)}">${esc(full.slice(0, max - 1).trimEnd())}…</span>`;
 }
 
-function vaultLinksCell(v) {
-  const parts = [];
-  if (v.vault) parts.push(`<a href="${escAttr(v.vault)}">vault</a>`);
-  if (v.web) parts.push(`<a href="${escAttr(v.web)}">web</a>`);
-  return parts.join(" / ");
+function linkCell(url, label) {
+  return url ? `<a href="${escAttr(url)}">${label}</a>` : "";
 }
 
 function loadJson(path) {
@@ -181,7 +178,7 @@ function group(entries, order) {
 }
 
 function vaultCells(v) {
-  return `<td>${cell(v.name, MAX_NAME)}</td><td>${cell(v.author, MAX_AUTHOR)}</td><td>${vaultLinksCell(v)}</td><td>${v.star ? "✨" : ""}</td>`;
+  return `<td>${cell(v.name, MAX_NAME)}</td><td>${cell(v.author, MAX_AUTHOR)}</td><td>${linkCell(v.vault, "vault")}</td><td>${linkCell(v.web, "web")}</td><td>${v.star ? "✨" : ""}</td>`;
 }
 
 function renderVaultTable(grouped) {
@@ -189,11 +186,12 @@ function renderVaultTable(grouped) {
     '<table class="vault-table">',
     "  <thead>",
     "    <tr>",
-    '      <th class="col-category" width="20%">Category</th>',
+    '      <th class="col-category" width="18%">Category</th>',
     '      <th class="col-name" width="36%">Name</th>',
     '      <th class="col-author" width="24%">Author</th>',
-    '      <th class="col-links" width="15%">Links</th>',
-    '      <th class="col-star" width="5%">★</th>',
+    '      <th class="col-vault" width="8%">Vault</th>',
+    '      <th class="col-web" width="8%">Web</th>',
+    '      <th class="col-star" width="6%">★</th>',
     "    </tr>",
     "  </thead>",
   ];
