@@ -37,6 +37,15 @@ function escAttr(text) {
   return esc(text).replace(/"/g, "&quot;");
 }
 
+// GitHub drops CSS, so long texts are cut here; the full text shows on hover.
+const MAX_NAME = 28;
+const MAX_AUTHOR = 20;
+function cell(text, max) {
+  const full = String(text ?? "");
+  if (full.length <= max) return esc(full);
+  return `<span title="${escAttr(full)}">${esc(full.slice(0, max - 1).trimEnd())}…</span>`;
+}
+
 function vaultLinksCell(v) {
   const parts = [];
   if (v.vault) parts.push(`<a href="${escAttr(v.vault)}">vault</a>`);
@@ -171,8 +180,8 @@ function group(entries, order) {
   return [...grouped.entries()].filter(([, list]) => list.length > 0);
 }
 
-function vaultDisplay(v) {
-  return v.author ? `${v.name} — ${v.author}` : v.name;
+function vaultCells(v) {
+  return `<td>${cell(v.name, MAX_NAME)}</td><td>${cell(v.author, MAX_AUTHOR)}</td><td>${vaultLinksCell(v)}</td><td>${v.star ? "✨" : ""}</td>`;
 }
 
 function renderVaultTable(grouped) {
@@ -180,10 +189,11 @@ function renderVaultTable(grouped) {
     '<table class="vault-table">',
     "  <thead>",
     "    <tr>",
-    '      <th class="col-category">Category</th>',
-    '      <th class="col-name">Name and author</th>',
-    '      <th class="col-links">Links</th>',
-    '      <th class="col-star">★</th>',
+    '      <th class="col-category" width="20%">Category</th>',
+    '      <th class="col-name" width="36%">Name</th>',
+    '      <th class="col-author" width="24%">Author</th>',
+    '      <th class="col-links" width="15%">Links</th>',
+    '      <th class="col-star" width="5%">★</th>',
     "    </tr>",
     "  </thead>",
   ];
@@ -191,15 +201,9 @@ function renderVaultTable(grouped) {
     lines.push("  <tbody>");
     lines.push('    <tr class="section-row">');
     lines.push(`      <th rowspan="${entries.length}" class="category-cell">${esc(cat)}</th>`);
-    lines.push(`      <td>${esc(vaultDisplay(entries[0]))}</td>`);
-    lines.push(`      <td>${vaultLinksCell(entries[0])}</td>`);
-    lines.push(`      <td>${entries[0].star ? "✨" : ""}</td>`);
+    lines.push(`      ${vaultCells(entries[0])}`);
     lines.push("    </tr>");
-    for (const v of entries.slice(1)) {
-      lines.push(
-        `    <tr><td>${esc(vaultDisplay(v))}</td><td>${vaultLinksCell(v)}</td><td>${v.star ? "✨" : ""}</td></tr>`,
-      );
-    }
+    for (const v of entries.slice(1)) lines.push(`    <tr>${vaultCells(v)}</tr>`);
     lines.push("  </tbody>");
   }
   lines.push("</table>");
@@ -215,9 +219,9 @@ function renderResourceTable(grouped) {
     '<table class="vault-table">',
     "  <thead>",
     "    <tr>",
-    '      <th class="col-category">Category</th>',
-    '      <th class="col-name">Name</th>',
-    '      <th class="col-links">Links</th>',
+    '      <th class="col-category" width="20%">Category</th>',
+    '      <th class="col-name" width="60%">Name</th>',
+    '      <th class="col-links" width="20%">Links</th>',
     "    </tr>",
     "  </thead>",
   ];
@@ -225,11 +229,11 @@ function renderResourceTable(grouped) {
     lines.push("  <tbody>");
     lines.push('    <tr class="section-row">');
     lines.push(`      <th rowspan="${entries.length}" class="category-cell">${esc(cat)}</th>`);
-    lines.push(`      <td>${esc(entries[0].name)}</td>`);
+    lines.push(`      <td>${cell(entries[0].name, MAX_NAME * 2)}</td>`);
     lines.push(`      <td>${resourceLinksCell(entries[0])}</td>`);
     lines.push("    </tr>");
     for (const r of entries.slice(1)) {
-      lines.push(`    <tr><td>${esc(r.name)}</td><td>${resourceLinksCell(r)}</td></tr>`);
+      lines.push(`    <tr><td>${cell(r.name, MAX_NAME * 2)}</td><td>${resourceLinksCell(r)}</td></tr>`);
     }
     lines.push("  </tbody>");
   }

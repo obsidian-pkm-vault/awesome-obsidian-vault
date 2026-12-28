@@ -46,8 +46,8 @@ Rules:
    category there with a scope and explain which existing entries, if any,
    should move. Sorting within a category is automatic.
 2. **name / author** — `name` is the vault title, `author` the handle (or
-   `null` if there is none). They render as `Name — author` with an em
-   dash. No `|` characters.
+   `null` if there is none). They render in separate columns; very long
+   values are cut with `…`. No `|` characters.
 3. **vault / web** — links to the source (usually a Git repo) and the
    published site. Use `null` if there is none; at least one is required
    (enforced by the script).

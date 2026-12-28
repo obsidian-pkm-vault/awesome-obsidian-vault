@@ -9,7 +9,7 @@
 
 A curated list of awesome resources, templates, guides for developers, digital gardeners, and learners as an obsidian vault (basically markdown format with assets) that can be downloaded and used offline.
 
-## Vaults and websites grouped by topic or purpose (63)
+## Vaults and websites grouped by topic or purpose (65)
 
 > [!TIP]
 > ✨ marks a standout pick — a particularly polished, complete, or popular vault.
@@ -18,116 +18,107 @@ A curated list of awesome resources, templates, guides for developers, digital g
 <table class="vault-table">
   <thead>
     <tr>
-      <th class="col-category">Category</th>
-      <th class="col-name">Name and author</th>
-      <th class="col-links">Links</th>
-      <th class="col-star">★</th>
+      <th class="col-category" width="20%">Category</th>
+      <th class="col-name" width="36%">Name</th>
+      <th class="col-author" width="24%">Author</th>
+      <th class="col-links" width="15%">Links</th>
+      <th class="col-star" width="5%">★</th>
     </tr>
   </thead>
   <tbody>
     <tr class="section-row">
       <th rowspan="2" class="category-cell">Curated Directories</th>
-      <td>Free Media Heck Yeah — nbats</td>
-      <td><a href="https://github.com/fmhy/edit">vault</a> / <a href="https://fmhy.net/">web</a></td>
-      <td>✨</td>
+      <td>Free Media Heck Yeah</td><td>nbats</td><td><a href="https://github.com/fmhy/edit">vault</a> / <a href="https://fmhy.net/">web</a></td><td>✨</td>
     </tr>
-    <tr><td>Interneto — David7ce</td><td><a href="https://github.com/interneto/interneto.github.io">vault</a> / <a href="https://interneto.github.io/">web</a></td><td>✨</td></tr>
+    <tr><td>Interneto</td><td>David7ce</td><td><a href="https://github.com/interneto/interneto.github.io">vault</a> / <a href="https://interneto.github.io/">web</a></td><td>✨</td></tr>
   </tbody>
   <tbody>
     <tr class="section-row">
-      <th rowspan="10" class="category-cell">Food &amp; Cooking</th>
-      <td>Based.cooking — Luke Smith</td>
-      <td><a href="https://github.com/lukesmithxyz/based.cooking">vault</a> / <a href="https://based.cooking/">web</a></td>
-      <td>✨</td>
+      <th rowspan="12" class="category-cell">Food &amp; Cooking</th>
+      <td>Based.cooking</td><td>Luke Smith</td><td><a href="https://github.com/lukesmithxyz/based.cooking">vault</a> / <a href="https://based.cooking/">web</a></td><td>✨</td>
     </tr>
-    <tr><td>Chowdown — Clarklab</td><td><a href="https://github.com/clarklab/chowdown">vault</a> / <a href="https://chowdown.io/">web</a></td><td></td></tr>
-    <tr><td>Cookbook — Douglaslassance</td><td><a href="https://github.com/douglaslassance/cookbook">vault</a></td><td></td></tr>
-    <tr><td>DevCookbook — Microsoft</td><td><a href="https://github.com/microsoft/DevCookbook/">vault</a> / <a href="https://microsoft.github.io/DevCookbook/">web</a></td><td></td></tr>
-    <tr><td>Giallozafferano (Recipe site)</td><td><a href="https://www.giallozafferano.com/">web</a></td><td></td></tr>
-    <tr><td>Grimgrains — Hundredrabbits</td><td><a href="https://github.com/hundredrabbits/Grimgrains">vault</a> / <a href="https://grimgrains.com/site/home.html">web</a></td><td>✨</td></tr>
-    <tr><td>HowToCook (Chinese) — Anduin2017</td><td><a href="https://github.com/Anduin2017/HowToCook">vault</a> / <a href="https://howtocook.aiursoft.com/">web</a></td><td></td></tr>
-    <tr><td>Recetas Cocina (Dataset) — Frorozcol</td><td><a href="https://huggingface.co/datasets/Frorozcol/recetas-cocina">vault</a></td><td>✨</td></tr>
-    <tr><td>Recetas de Cocina — Obsidian PKM Vault</td><td><a href="https://github.com/obsidian-pkm-vault/recetas-cocina">vault</a> / <a href="https://obsidian-pkm-vault.github.io/recetas-cocina/">web</a></td><td>✨</td></tr>
-    <tr><td>Recipes as JSON — Dpapathanasiou</td><td><a href="https://github.com/dpapathanasiou/recipes">vault</a></td><td>✨</td></tr>
+    <tr><td>Chowdown</td><td>Clarklab</td><td><a href="https://github.com/clarklab/chowdown">vault</a> / <a href="https://chowdown.io/">web</a></td><td></td></tr>
+    <tr><td>Cookbook</td><td>Douglaslassance</td><td><a href="https://github.com/douglaslassance/cookbook">vault</a></td><td></td></tr>
+    <tr><td>DevCookbook</td><td>Microsoft</td><td><a href="https://github.com/microsoft/DevCookbook/">vault</a> / <a href="https://microsoft.github.io/DevCookbook/">web</a></td><td></td></tr>
+    <tr><td>Grimgrains</td><td>Hundredrabbits</td><td><a href="https://github.com/hundredrabbits/Grimgrains">vault</a> / <a href="https://grimgrains.com/site/home.html">web</a></td><td>✨</td></tr>
+    <tr><td>HowToCook (Chinese)</td><td>Anduin2017</td><td><a href="https://github.com/Anduin2017/HowToCook">vault</a> / <a href="https://howtocook.aiursoft.com/">web</a></td><td></td></tr>
+    <tr><td>Pizza Dough</td><td>Hendricius</td><td><a href="https://github.com/hendricius/pizza-dough">vault</a> / <a href="https://pizza-calculator.the-bread-code.io/">web</a></td><td></td></tr>
+    <tr><td>Recetas Cocina (Dataset)</td><td>Frorozcol</td><td><a href="https://huggingface.co/datasets/Frorozcol/recetas-cocina">vault</a></td><td>✨</td></tr>
+    <tr><td>Recetas de Cocina</td><td>Obsidian PKM Vault</td><td><a href="https://github.com/obsidian-pkm-vault/recetas-cocina">vault</a> / <a href="https://obsidian-pkm-vault.github.io/recetas-cocina/">web</a></td><td>✨</td></tr>
+    <tr><td>Recipe Book</td><td>Jeff Thompson</td><td><a href="https://github.com/jeffThompson/Recipes">vault</a> / <a href="https://jeffreythompson.org/recipes/">web</a></td><td></td></tr>
+    <tr><td>Recipes as JSON</td><td>Dpapathanasiou</td><td><a href="https://github.com/dpapathanasiou/recipes">vault</a></td><td>✨</td></tr>
+    <tr><td>Recipes in Cooklang</td><td>Nicholas Wilde</td><td><a href="https://github.com/nicholaswilde/recipes">vault</a> / <a href="https://nicholaswilde.io/recipes/">web</a></td><td></td></tr>
   </tbody>
   <tbody>
     <tr class="section-row">
       <th rowspan="11" class="category-cell">Knowledge &amp; Reference</th>
-      <td>BJJGraph — diogoseca</td>
-      <td><a href="https://github.com/diogoseca/bjjgraph/tree/main/content">vault</a> / <a href="https://bjjgraph.org/">web</a></td>
-      <td></td>
+      <td>BJJGraph</td><td>diogoseca</td><td><a href="https://github.com/diogoseca/bjjgraph/tree/main/content">vault</a> / <a href="https://bjjgraph.org/">web</a></td><td></td>
     </tr>
-    <tr><td>Blue Book — lyz-code</td><td><a href="https://github.com/lyz-code/blue-book">vault</a> / <a href="https://lyz-code.github.io/blue-book/">web</a></td><td></td></tr>
-    <tr><td>Cheatsheets — Rico Sta. Cruz</td><td><a href="https://github.com/rstacruz/cheatsheets">vault</a> / <a href="https://devhints.io/">web</a></td><td></td></tr>
-    <tr><td>Gatekeeperwiki Game — Gravity Lagoon</td><td><a href="https://github.com/Mondrethos/gatekeeperwiki">vault</a> / <a href="https://www.gatekeeper.wiki/">web</a></td><td></td></tr>
-    <tr><td>KaaS — Jimbrig</td><td><a href="https://github.com/jimbrig/KaaS">vault</a> / <a href="https://kaas.jimbrig.com/">web</a></td><td></td></tr>
-    <tr><td>Obsidian Hub</td><td><a href="https://github.com/community-archive/obsidian-hub">vault</a> / <a href="https://publish.obsidian.md/hub/00+-+Start+here">web</a></td><td>✨</td></tr>
-    <tr><td>Obsidian Icewind — Shervinsahba</td><td><a href="https://github.com/shervinsahba/obsidian-icewind">vault</a> / <a href="https://icewind.quest/">web</a></td><td>✨</td></tr>
-    <tr><td>Ontology Engineering Curriculum — fabio-rovai</td><td><a href="https://github.com/fabio-rovai/ontology-curriculum/tree/main/vault">vault</a></td><td></td></tr>
-    <tr><td>Podcast Wiki — HagaiHen</td><td><a href="https://github.com/HagaiHen/podcast-wiki">vault</a> / <a href="https://hagaihen.github.io/podcast-wiki/">web</a></td><td></td></tr>
-    <tr><td>Wikiterra Vault</td><td><a href="https://github.com/Wikiterra/wikiterra-vault">vault</a> / <a href="https://wikiterra.github.io/">web</a></td><td></td></tr>
-    <tr><td>Yangming Mind OS — sunhaoyu-sawma</td><td><a href="https://github.com/sunhaoyu-sawma/Yangming-Mind-OS">vault</a> / <a href="https://sunhaoyu-sawma.github.io/Yangming-Mind-OS/">web</a></td><td></td></tr>
+    <tr><td>Blue Book</td><td>lyz-code</td><td><a href="https://github.com/lyz-code/blue-book">vault</a> / <a href="https://lyz-code.github.io/blue-book/">web</a></td><td></td></tr>
+    <tr><td>Cheatsheets</td><td>Rico Sta. Cruz</td><td><a href="https://github.com/rstacruz/cheatsheets">vault</a> / <a href="https://devhints.io/">web</a></td><td></td></tr>
+    <tr><td>Gatekeeperwiki Game</td><td>Gravity Lagoon</td><td><a href="https://github.com/Mondrethos/gatekeeperwiki">vault</a> / <a href="https://www.gatekeeper.wiki/">web</a></td><td></td></tr>
+    <tr><td>KaaS</td><td>Jimbrig</td><td><a href="https://github.com/jimbrig/KaaS">vault</a> / <a href="https://kaas.jimbrig.com/">web</a></td><td></td></tr>
+    <tr><td>Obsidian Hub</td><td>Obsidian Community</td><td><a href="https://github.com/community-archive/obsidian-hub">vault</a> / <a href="https://publish.obsidian.md/hub/00+-+Start+here">web</a></td><td>✨</td></tr>
+    <tr><td>Obsidian Icewind</td><td>Shervinsahba</td><td><a href="https://github.com/shervinsahba/obsidian-icewind">vault</a> / <a href="https://icewind.quest/">web</a></td><td>✨</td></tr>
+    <tr><td><span title="Ontology Engineering Curriculum">Ontology Engineering Curric…</span></td><td>fabio-rovai</td><td><a href="https://github.com/fabio-rovai/ontology-curriculum/tree/main/vault">vault</a></td><td></td></tr>
+    <tr><td>Podcast Wiki</td><td>HagaiHen</td><td><a href="https://github.com/HagaiHen/podcast-wiki">vault</a> / <a href="https://hagaihen.github.io/podcast-wiki/">web</a></td><td></td></tr>
+    <tr><td>Wikiterra Vault</td><td>Wikiterra</td><td><a href="https://github.com/Wikiterra/wikiterra-vault">vault</a> / <a href="https://wikiterra.github.io/">web</a></td><td></td></tr>
+    <tr><td>Yangming Mind OS</td><td>sunhaoyu-sawma</td><td><a href="https://github.com/sunhaoyu-sawma/Yangming-Mind-OS">vault</a> / <a href="https://sunhaoyu-sawma.github.io/Yangming-Mind-OS/">web</a></td><td></td></tr>
   </tbody>
   <tbody>
     <tr class="section-row">
       <th rowspan="16" class="category-cell">Programming &amp; Software</th>
-      <td>Awesome Agent Skills — VoltAgent</td>
-      <td><a href="https://github.com/VoltAgent/awesome-agent-skills">vault</a> / <a href="https://officialskills.sh/">web</a></td>
-      <td></td>
+      <td>Awesome Agent Skills</td><td>VoltAgent</td><td><a href="https://github.com/VoltAgent/awesome-agent-skills">vault</a> / <a href="https://officialskills.sh/">web</a></td><td></td>
     </tr>
-    <tr><td>Computer Guides — mayfrost</td><td><a href="https://github.com/mayfrost/guides/tree/master">vault</a></td><td></td></tr>
-    <tr><td>Computing notes — Pakgin</td><td><a href="https://github.com/pakgin/notes">vault</a></td><td></td></tr>
-    <tr><td>CompuWiki — David7ce</td><td><a href="https://github.com/compuwiki/compuwiki.github.io">vault</a> / <a href="https://compuwiki.github.io/">web</a></td><td></td></tr>
-    <tr><td>CS Notes — xy-241</td><td><a href="https://github.com/xy-241/CS-Notes">vault</a> / <a href="https://notes.yxy.ninja/">web</a></td><td></td></tr>
-    <tr><td>CyberChef — GCHQ</td><td><a href="https://github.com/gchq/CyberChef">vault</a> / <a href="https://gchq.github.io/CyberChef/">web</a></td><td></td></tr>
-    <tr><td>Data Engineering Wiki</td><td><a href="https://github.com/data-engineering-community/data-engineering-wiki">vault</a> / <a href="https://dataengineering.wiki/Index">web</a></td><td></td></tr>
-    <tr><td>Dotnet API Docs</td><td><a href="https://github.com/dotnet/dotnet-api-docs">vault</a> / <a href="https://learn.microsoft.com/en-us/dotnet/api/">web</a></td><td></td></tr>
-    <tr><td>Jailbreaks — togg53192-cmd</td><td><a href="https://github.com/togg53192-cmd/jailbreaks">vault</a></td><td></td></tr>
-    <tr><td>JavaScript Info (EN)</td><td><a href="https://github.com/javascript-tutorial/en.javascript.info">vault</a> / <a href="https://javascript.info/">web</a></td><td></td></tr>
-    <tr><td>Learning Notes — Keyvanakbary</td><td><a href="https://github.com/keyvanakbary/learning-notes">vault</a> / <a href="https://keyvanakbary.github.io/learning-notes/">web</a></td><td></td></tr>
-    <tr><td>Obsidian Tasks — Obsidian Tasks Group</td><td><a href="https://github.com/obsidian-tasks-group/obsidian-tasks">vault</a> / <a href="https://publish.obsidian.md/tasks/">web</a></td><td></td></tr>
-    <tr><td>OSSU Computer Science</td><td><a href="https://github.com/ossu/computer-science">vault</a> / <a href="https://cs.ossu.dev/">web</a></td><td></td></tr>
-    <tr><td>Skills — Vercel labs</td><td><a href="https://github.com/vercel-labs/skills">vault</a> / <a href="https://www.skills.sh/">web</a></td><td></td></tr>
-    <tr><td>SQL Docs — MicrosoftDocs</td><td><a href="https://github.com/MicrosoftDocs/sql-docs">vault</a> / <a href="https://learn.microsoft.com/en-us/sql/?view=sql-server-ver17">web</a></td><td></td></tr>
-    <tr><td>System Design 101 — ByteByteGoHq</td><td><a href="https://github.com/ByteByteGoHq/system-design-101">vault</a> / <a href="https://bytebytego.com/guides/">web</a></td><td></td></tr>
+    <tr><td>Computer Guides</td><td>mayfrost</td><td><a href="https://github.com/mayfrost/guides/tree/master">vault</a></td><td></td></tr>
+    <tr><td>Computing notes</td><td>Pakgin</td><td><a href="https://github.com/pakgin/notes">vault</a></td><td></td></tr>
+    <tr><td>CompuWiki</td><td>David7ce</td><td><a href="https://github.com/compuwiki/compuwiki.github.io">vault</a> / <a href="https://compuwiki.github.io/">web</a></td><td></td></tr>
+    <tr><td>CS Notes</td><td>xy-241</td><td><a href="https://github.com/xy-241/CS-Notes">vault</a> / <a href="https://notes.yxy.ninja/">web</a></td><td></td></tr>
+    <tr><td>CyberChef</td><td>GCHQ</td><td><a href="https://github.com/gchq/CyberChef">vault</a> / <a href="https://gchq.github.io/CyberChef/">web</a></td><td></td></tr>
+    <tr><td>Data Engineering Wiki</td><td><span title="Data Engineering Community">Data Engineering Co…</span></td><td><a href="https://github.com/data-engineering-community/data-engineering-wiki">vault</a> / <a href="https://dataengineering.wiki/Index">web</a></td><td></td></tr>
+    <tr><td>Dotnet API Docs</td><td>Microsoft</td><td><a href="https://github.com/dotnet/dotnet-api-docs">vault</a> / <a href="https://learn.microsoft.com/en-us/dotnet/api/">web</a></td><td></td></tr>
+    <tr><td>Jailbreaks</td><td>togg53192-cmd</td><td><a href="https://github.com/togg53192-cmd/jailbreaks">vault</a></td><td></td></tr>
+    <tr><td>JavaScript Info (EN)</td><td>Ilya Kantor</td><td><a href="https://github.com/javascript-tutorial/en.javascript.info">vault</a> / <a href="https://javascript.info/">web</a></td><td></td></tr>
+    <tr><td>Learning Notes</td><td>Keyvanakbary</td><td><a href="https://github.com/keyvanakbary/learning-notes">vault</a> / <a href="https://keyvanakbary.github.io/learning-notes/">web</a></td><td></td></tr>
+    <tr><td>Obsidian Tasks</td><td>Obsidian Tasks Group</td><td><a href="https://github.com/obsidian-tasks-group/obsidian-tasks">vault</a> / <a href="https://publish.obsidian.md/tasks/">web</a></td><td></td></tr>
+    <tr><td>OSSU Computer Science</td><td>OSSU</td><td><a href="https://github.com/ossu/computer-science">vault</a> / <a href="https://cs.ossu.dev/">web</a></td><td></td></tr>
+    <tr><td>Skills</td><td>Vercel labs</td><td><a href="https://github.com/vercel-labs/skills">vault</a> / <a href="https://www.skills.sh/">web</a></td><td></td></tr>
+    <tr><td>SQL Docs</td><td>MicrosoftDocs</td><td><a href="https://github.com/MicrosoftDocs/sql-docs">vault</a> / <a href="https://learn.microsoft.com/en-us/sql/?view=sql-server-ver17">web</a></td><td></td></tr>
+    <tr><td>System Design 101</td><td>ByteByteGoHq</td><td><a href="https://github.com/ByteByteGoHq/system-design-101">vault</a> / <a href="https://bytebytego.com/guides/">web</a></td><td></td></tr>
   </tbody>
   <tbody>
     <tr class="section-row">
       <th rowspan="8" class="category-cell">Publishing &amp; Personal Sites</th>
-      <td>Alexia Chen notes — AlexiaChen</td>
-      <td><a href="https://github.com/AlexiaChen/my-notes">vault</a></td>
-      <td></td>
+      <td>Alexia Chen notes</td><td>AlexiaChen</td><td><a href="https://github.com/AlexiaChen/my-notes">vault</a></td><td></td>
     </tr>
-    <tr><td>Devine Lu Linvega (oscean)</td><td><a href="https://github.com/XXIIVV/oscean">vault</a> / <a href="https://wiki.xxiivv.com/site/home.html">web</a></td><td></td></tr>
-    <tr><td>Digital Gardeners — MaggieAppleton</td><td><a href="https://github.com/MaggieAppleton/digital-gardeners">vault</a></td><td></td></tr>
-    <tr><td>Hundred Rabbits site</td><td><a href="https://github.com/hundredrabbits/100r.co">vault</a> / <a href="https://100r.co/site/home.html">web</a></td><td></td></tr>
-    <tr><td>Obsidian Digital Garden — m31-galaxy</td><td><a href="https://github.com/m31-galaxy/obsidian-digital-garden">vault</a> / <a href="https://notes.thatother.dev/">web</a></td><td></td></tr>
-    <tr><td>Obsidian Garden — sina-salahshour</td><td><a href="https://github.com/sina-salahshour/obsidian-garden">vault</a> / <a href="https://www.datagarden.ir/">web</a></td><td></td></tr>
-    <tr><td>Rekka Bellum (kokorobot)</td><td><a href="https://github.com/rekkabell/kokorobot">vault</a> / <a href="https://kokorobot.ca/site/">web</a></td><td></td></tr>
-    <tr><td>Topobon — Uroybd</td><td><a href="https://github.com/uroybd/topobon">vault</a> / <a href="https://hermitage.utsob.me/">web</a></td><td>✨</td></tr>
+    <tr><td>Digital Gardeners</td><td>MaggieAppleton</td><td><a href="https://github.com/MaggieAppleton/digital-gardeners">vault</a></td><td></td></tr>
+    <tr><td>Hundred Rabbits site</td><td>Hundredrabbits</td><td><a href="https://github.com/hundredrabbits/100r.co">vault</a> / <a href="https://100r.co/site/home.html">web</a></td><td></td></tr>
+    <tr><td>Kokorobot</td><td>Rekka Bellum</td><td><a href="https://github.com/rekkabell/kokorobot">vault</a> / <a href="https://kokorobot.ca/site/">web</a></td><td></td></tr>
+    <tr><td>Obsidian Digital Garden</td><td>m31-galaxy</td><td><a href="https://github.com/m31-galaxy/obsidian-digital-garden">vault</a> / <a href="https://notes.thatother.dev/">web</a></td><td></td></tr>
+    <tr><td>Obsidian Garden</td><td>sina-salahshour</td><td><a href="https://github.com/sina-salahshour/obsidian-garden">vault</a> / <a href="https://www.datagarden.ir/">web</a></td><td></td></tr>
+    <tr><td>Oscean</td><td>Devine Lu Linvega</td><td><a href="https://github.com/XXIIVV/oscean">vault</a> / <a href="https://wiki.xxiivv.com/site/home.html">web</a></td><td></td></tr>
+    <tr><td>Topobon</td><td>Uroybd</td><td><a href="https://github.com/uroybd/topobon">vault</a> / <a href="https://hermitage.utsob.me/">web</a></td><td>✨</td></tr>
   </tbody>
   <tbody>
     <tr class="section-row">
       <th rowspan="16" class="category-cell">Sample Vaults &amp; Templates</th>
-      <td>Cogiforge — Arthuro0103</td>
-      <td><a href="https://github.com/Arthuro0103/cogiforge">vault</a></td>
-      <td></td>
+      <td>Cogiforge</td><td>Arthuro0103</td><td><a href="https://github.com/Arthuro0103/cogiforge">vault</a></td><td></td>
     </tr>
-    <tr><td>DashboardPlusPlus — TfTHacker</td><td><a href="https://github.com/TfTHacker/DashboardPlusPlus">vault</a> / <a href="https://tfthacker.com/DashboardPlusPLus">web</a></td><td></td></tr>
-    <tr><td>Digital Garden Docs — oleeskild</td><td><a href="https://github.com/oleeskild/digitalgardendocs">vault</a> / <a href="https://docs.forestry.md/">web</a></td><td></td></tr>
-    <tr><td>FridayOS 1.0 — Robinson AI Lab / Owen Teng</td><td><a href="https://github.com/Robinson-AI-Lab/FridayOS1.0">vault</a></td><td></td></tr>
-    <tr><td>Ideaverse — LYT (Nick Milo)</td><td><a href="https://www.linkingyourthinking.com/ideaverse-for-obsidian/onboarding-ideaverse">web</a></td><td></td></tr>
-    <tr><td>JDAK (Johnny Decimal Agent Kit) — kenmazaika</td><td><a href="https://github.com/kenmazaika/jdak-template">vault</a></td><td></td></tr>
-    <tr><td>Kepano Obsidian</td><td><a href="https://github.com/kepano/kepano-obsidian">vault</a> / <a href="https://stephango.com/vault">web</a></td><td>✨</td></tr>
-    <tr><td>Obsidian Consulting Components — Engagement Desk</td><td><a href="https://github.com/engagementdesk/obsidian-consulting-components">vault</a></td><td></td></tr>
-    <tr><td>Obsidian Templates — Groepl</td><td><a href="https://github.com/groepl/Obsidian-Templates">vault</a></td><td></td></tr>
-    <tr><td>Obsidian Templates — Ykerus</td><td><a href="https://github.com/ykerus/obsidian-templates">vault</a></td><td></td></tr>
-    <tr><td>Obsidian Vault Template — CyanVoxel</td><td><a href="https://github.com/CyanVoxel/Obsidian-Vault-Template">vault</a></td><td></td></tr>
-    <tr><td>Personal Knowledge Base Template — wangshuhui0613</td><td><a href="https://github.com/wangshuhui0613/keep-the-why">vault</a> / <a href="https://wangshuhui0613.github.io/keep-the-why/">web</a></td><td></td></tr>
-    <tr><td>Second Brain Starter — secondbrainstarter</td><td><a href="https://github.com/secondbrainstarter/second-brain-starter">vault</a> / <a href="https://secondbrainstarter.github.io/">web</a></td><td></td></tr>
-    <tr><td>Self-Knowledge Vault — Tanudai</td><td><a href="https://github.com/tanudai/ASTRODAI-VAULT">vault</a> / <a href="https://astrodai.com/obsidian/">web</a></td><td></td></tr>
-    <tr><td>Undercroft — Latticework Labs</td><td><a href="https://github.com/latticeworklabs-eng/undercroft">vault</a></td><td></td></tr>
-    <tr><td>Vault of Loci — erikunha</td><td><a href="https://github.com/erikunha/vault-of-loci">vault</a></td><td></td></tr>
+    <tr><td>DashboardPlusPlus</td><td>TfTHacker</td><td><a href="https://github.com/TfTHacker/DashboardPlusPlus">vault</a> / <a href="https://tfthacker.com/DashboardPlusPLus">web</a></td><td></td></tr>
+    <tr><td>Digital Garden Docs</td><td>oleeskild</td><td><a href="https://github.com/oleeskild/digitalgardendocs">vault</a> / <a href="https://docs.forestry.md/">web</a></td><td></td></tr>
+    <tr><td>FridayOS 1.0</td><td><span title="Robinson AI Lab / Owen Teng">Robinson AI Lab / O…</span></td><td><a href="https://github.com/Robinson-AI-Lab/FridayOS1.0">vault</a></td><td></td></tr>
+    <tr><td>Ideaverse</td><td>LYT (Nick Milo)</td><td><a href="https://www.linkingyourthinking.com/ideaverse-for-obsidian/onboarding-ideaverse">web</a></td><td></td></tr>
+    <tr><td><span title="JDAK (Johnny Decimal Agent Kit)">JDAK (Johnny Decimal Agent…</span></td><td>kenmazaika</td><td><a href="https://github.com/kenmazaika/jdak-template">vault</a></td><td></td></tr>
+    <tr><td>Kepano Obsidian</td><td>Steph Ango</td><td><a href="https://github.com/kepano/kepano-obsidian">vault</a> / <a href="https://stephango.com/vault">web</a></td><td>✨</td></tr>
+    <tr><td><span title="Obsidian Consulting Components">Obsidian Consulting Compone…</span></td><td>Engagement Desk</td><td><a href="https://github.com/engagementdesk/obsidian-consulting-components">vault</a></td><td></td></tr>
+    <tr><td>Obsidian Templates</td><td>Groepl</td><td><a href="https://github.com/groepl/Obsidian-Templates">vault</a></td><td></td></tr>
+    <tr><td>Obsidian Templates</td><td>Ykerus</td><td><a href="https://github.com/ykerus/obsidian-templates">vault</a></td><td></td></tr>
+    <tr><td>Obsidian Vault Template</td><td>CyanVoxel</td><td><a href="https://github.com/CyanVoxel/Obsidian-Vault-Template">vault</a></td><td></td></tr>
+    <tr><td><span title="Personal Knowledge Base Template">Personal Knowledge Base Tem…</span></td><td>wangshuhui0613</td><td><a href="https://github.com/wangshuhui0613/keep-the-why">vault</a> / <a href="https://wangshuhui0613.github.io/keep-the-why/">web</a></td><td></td></tr>
+    <tr><td>Second Brain Starter</td><td>secondbrainstarter</td><td><a href="https://github.com/secondbrainstarter/second-brain-starter">vault</a> / <a href="https://secondbrainstarter.github.io/">web</a></td><td></td></tr>
+    <tr><td>Self-Knowledge Vault</td><td>Tanudai</td><td><a href="https://github.com/tanudai/ASTRODAI-VAULT">vault</a> / <a href="https://astrodai.com/obsidian/">web</a></td><td></td></tr>
+    <tr><td>Undercroft</td><td>Latticework Labs</td><td><a href="https://github.com/latticeworklabs-eng/undercroft">vault</a></td><td></td></tr>
+    <tr><td>Vault of Loci</td><td>erikunha</td><td><a href="https://github.com/erikunha/vault-of-loci">vault</a></td><td></td></tr>
   </tbody>
 </table>
 <!-- VAULTS:END -->
@@ -140,9 +131,9 @@ A curated list of awesome resources, templates, guides for developers, digital g
 <table class="vault-table">
   <thead>
     <tr>
-      <th class="col-category">Category</th>
-      <th class="col-name">Name</th>
-      <th class="col-links">Links</th>
+      <th class="col-category" width="20%">Category</th>
+      <th class="col-name" width="60%">Name</th>
+      <th class="col-links" width="20%">Links</th>
     </tr>
   </thead>
   <tbody>

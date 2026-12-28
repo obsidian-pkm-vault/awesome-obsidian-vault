@@ -22,8 +22,8 @@ entry and renders the definitions into `TAXONOMY.md`.
 
 ## `vaults.json`
 
-Array of entries. Displayed as `Name — author` in the `Name and author`
-column (or just `Name` when `author` is `null`).
+Array of entries. `name` and `author` render as separate columns; texts longer than
+the column limit are cut with `…` (full text on hover).
 
 | Field      | Required       | Meaning                                                        |
 |------------|----------------|----------------------------------------------------------------|
