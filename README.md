@@ -9,7 +9,7 @@
 
 A curated list of awesome resources, templates, guides for developers, digital gardeners, and learners as an obsidian vault (basically markdown format with assets) that can be downloaded and used offline.
 
-## Vaults and websites grouped by topic or purpose (65)
+## Vaults and websites grouped by topic or purpose (66)
 
 > [!TIP]
 > ✨ marks a standout pick — a particularly polished, complete, or popular vault.
@@ -34,7 +34,7 @@ A curated list of awesome resources, templates, guides for developers, digital g
   </tbody>
   <tbody>
     <tr class="section-row">
-      <th rowspan="12" class="category-cell">Food &amp; Cooking</th>
+      <th rowspan="13" class="category-cell">Food &amp; Cooking</th>
       <td>Based.cooking</td><td>Luke Smith</td><td><a href="https://github.com/lukesmithxyz/based.cooking">vault</a> / <a href="https://based.cooking/">web</a></td><td>✨</td>
     </tr>
     <tr><td>Chowdown</td><td>Clarklab</td><td><a href="https://github.com/clarklab/chowdown">vault</a> / <a href="https://chowdown.io/">web</a></td><td></td></tr>
@@ -48,6 +48,7 @@ A curated list of awesome resources, templates, guides for developers, digital g
     <tr><td>Recipe Book</td><td>Jeff Thompson</td><td><a href="https://github.com/jeffThompson/Recipes">vault</a> / <a href="https://jeffreythompson.org/recipes/">web</a></td><td></td></tr>
     <tr><td>Recipes as JSON</td><td>Dpapathanasiou</td><td><a href="https://github.com/dpapathanasiou/recipes">vault</a></td><td>✨</td></tr>
     <tr><td>Recipes in Cooklang</td><td>Nicholas Wilde</td><td><a href="https://github.com/nicholaswilde/recipes">vault</a> / <a href="https://nicholaswilde.io/recipes/">web</a></td><td></td></tr>
+    <tr><td>Ricettario Wikibooks</td><td>Obsidian PKM Vault</td><td><a href="https://github.com/obsidian-pkm-vault/ricettario-wikibooks">vault</a> / <a href="https://it.wikibooks.org/wiki/Libro_di_cucina">web</a></td><td></td></tr>
   </tbody>
   <tbody>
     <tr class="section-row">
