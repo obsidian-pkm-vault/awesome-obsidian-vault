@@ -1,5 +1,7 @@
 # Agent instructions
 
+Engineering standard: follow [STANDARDS.md](https://github.com/David7ce/AgenticHub/blob/main/STANDARDS.md); the rules in this file add to it.
+
 This repository is a curated list of Obsidian-compatible vaults and resources.
 
 ## Before working
