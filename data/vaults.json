@@ -526,5 +526,13 @@
     "vault": "https://github.com/obsidian-pkm-vault/ricettario-wikibooks",
     "web": "https://it.wikibooks.org/wiki/Libro_di_cucina",
     "star": false
+  },
+  {
+    "category": "Publishing & Personal Sites",
+    "name": "See the Forest notes",
+    "author": "PerrinYong",
+    "vault": null,
+    "web": "https://perrinyong.com/",
+    "star": false
   }
 ]
