@@ -9,7 +9,7 @@
 
 A curated list of awesome resources, templates, guides for developers, digital gardeners, and learners as an obsidian vault (basically markdown format with assets) that can be downloaded and used offline.
 
-## Vaults and websites grouped by topic or purpose (66)
+## Vaults and websites grouped by topic or purpose (67)
 
 > [!TIP]
 > ✨ marks a standout pick — a particularly polished, complete, or popular vault.
@@ -90,7 +90,7 @@ A curated list of awesome resources, templates, guides for developers, digital g
   </tbody>
   <tbody>
     <tr class="section-row">
-      <th rowspan="8" class="category-cell">Publishing &amp; Personal Sites</th>
+      <th rowspan="9" class="category-cell">Publishing &amp; Personal Sites</th>
       <td>Alexia Chen notes</td><td>AlexiaChen</td><td><a href="https://github.com/AlexiaChen/my-notes">vault</a></td><td></td><td></td>
     </tr>
     <tr><td>Digital Gardeners</td><td>MaggieAppleton</td><td><a href="https://github.com/MaggieAppleton/digital-gardeners">vault</a></td><td></td><td></td></tr>
@@ -99,6 +99,7 @@ A curated list of awesome resources, templates, guides for developers, digital g
     <tr><td>Obsidian Digital Garden</td><td>m31-galaxy</td><td><a href="https://github.com/m31-galaxy/obsidian-digital-garden">vault</a></td><td><a href="https://notes.thatother.dev/">web</a></td><td></td></tr>
     <tr><td>Obsidian Garden</td><td>sina-salahshour</td><td><a href="https://github.com/sina-salahshour/obsidian-garden">vault</a></td><td><a href="https://www.datagarden.ir/">web</a></td><td></td></tr>
     <tr><td>Oscean</td><td>Devine Lu Linvega</td><td><a href="https://github.com/XXIIVV/oscean">vault</a></td><td><a href="https://wiki.xxiivv.com/site/home.html">web</a></td><td></td></tr>
+    <tr><td>See the Forest notes</td><td>PerrinYong</td><td></td><td><a href="https://perrinyong.com/">web</a></td><td></td></tr>
     <tr><td>Topobon</td><td>Uroybd</td><td><a href="https://github.com/uroybd/topobon">vault</a></td><td><a href="https://hermitage.utsob.me/">web</a></td><td>✨</td></tr>
   </tbody>
   <tbody>
